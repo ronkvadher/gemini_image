@@ -1,0 +1,33 @@
+{
+  "parameters": {
+    "authentication": "none",
+    "requestMethod": "POST",
+    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent",
+    "jsonParameters": true,
+    "options": {
+      "bodyContentType": "raw"
+    },
+    "queryParametersJson": {},
+    "bodyParametersJson": {
+      "contents": [
+        {
+          "parts": [
+            {
+              "text": "Create a high quality, vibrant YouTube thumbnail about {{ $json.prompt }}. Style: bold text, colorful background, cinematic lighting."
+            }
+          ]
+        }
+      ],
+      "generationConfig": {
+        "responseMimeType": "image/png"
+      }
+    },
+    "headersJson": {
+      "Content-Type": "application/json",
+      "x-goog-api-key": ""
+    }
+  },
+  "id": "GeminiImageGen",
+  "name": "Gemini - Image Generation",
+  "type": "n8n-nodes-base.httpRequest"
+}
